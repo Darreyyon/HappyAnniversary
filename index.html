@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Anniversary ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-fixed"></div>
+
+
+<!-- BACKGROUND ANIMATION -->
+<div id="hearts"></div>
+<div id="flowers"></div>
+
+<!-- PAGE 1 -->
+<section class="page active">
+  <h1>Happy Valentine & 1st Anniversary 💖</h1>
+  <p class="subtitle">klik tombol yaa ✨</p>
+
+  <button class="btn" onclick="nextPage()">Open 💌</button>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page">
+  <h2>Our Memories 📸</h2>
+<div class="photo-wrapper">
+  <div class="photo-stack" id="photoStack">
+  <img src="img/1.png">
+  <img src="img/2.png">
+  <img src="img/3.png">
+  <img src="img/4.jpg">
+  <img src="img/5.jpg">
+  <img src="img/6.jpg">
+  <img src="img/7.jpg">
+  <img src="img/8.jpg">
+  </div>
+</div>
+
+ <button class="btn next-btn" onclick="nextPage()">Next</button>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page song-page">
+  <h2 class="song-title-main">A Song For You 🎵</h2>
+  <p class="song-subtitle">Songs that remind me of you</p>
+
+  <div class="song-stack">
+
+    <div class="song-card pink">
+      <img src="img/song1.jpg" class="album">
+      <div class="song-info">
+        <h3>Perfect</h3>
+        <span>Ed Sheeran</span>
+        <p>
+          “I found a love for me, darling just dive right in  
+          and follow my lead…”
+        </p>
+      </div>
+    </div>
+
+    
+    <div class="song-card pink">
+      <img src="img/song2.jpg" class="album">
+      <div class="song-info">
+        <h3>Always</h3>
+        <span>Bon Jovi</span>
+        <p>
+          “I'll be there 'til the stars don't shine
+'Til the heavens burst and the words don't rhyme
+I know when I die, you'll be on my mind
+And I'll love you, always”
+        </p>
+      </div>
+    </div>
+
+    
+    <div class="song-card pink">
+      <img src="img/song3.jpg" class="album">
+      <div class="song-info">
+        <h3>Swear It Again</h3>
+        <span>Westlife</span>
+        <p>
+          “So you should know this love we share
+Was never made to die
+I'm glad we're on this one-way street
+Just you and I”
+        </p>
+      </div>
+    </div>
+
+    <div class="song-card pink">
+      <img src="img/song4.png" class="album">
+      <div class="song-info">
+        <h3>Mantra</h3>
+        <span>Keng Harit</span>
+        <p>
+         "I'll cast the spell to keep it mine,
+I'll risk it all, nothing to hide"
+        </p>
+      </div>
+    </div>
+
+    <div class="song-card pink">
+      <img src="img/song5.png" class="album">
+      <div class="song-info">
+        <h3>As Long As You Love Me</h3>
+        <span>Backstreet Boys</span>
+        <p>
+        "how you got me blind is still a mystery
+I can't get you out of my head
+Don't care what is written in your history
+As long as you're here with me"
+        </p>
+      </div>
+    </div>
+
+     <div class="song-card pink">
+      <img src="img/song6.png" class="album">
+      <div class="song-info">
+        <h3>Until I Found You</h3>
+        <span>Stephen Sanchez</span>
+        <p>
+          “I would never fall in love again  
+          until I found you…”
+        </p>
+      </div>
+    </div>
+
+     <div class="song-card pink">
+      <img src="img/song7.png" class="album">
+      <div class="song-info">
+        <h3>I Don’t Want to Miss a Thing</h3>
+        <span>Aerosmith</span>
+        <p>
+         "Then I kiss your eyes and thank God we're together
+And I just wanna stay with you in this moment forever"
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <button class="btn next-btn" onclick="nextPage()">Next 💗</button>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page">
+  <h2>I Wrote You a Letter 💌</h2>
+
+  <div class="envelope" onclick="openLetter()">
+    <div class="letter">
+      <p>
+        Happy anniversary & valentine, kak 🤍<br><br>
+        Hari ini aku cuma pengen bilang terima kasih.
+Terima kasih karena sudah hadir, bertahan, dan nggak pergi meskipun aku nggak selalu mudah dimengerti.
+
+Bersama kakak, aku merasa aman jadi diri aku sendiri.
+Aku bisa capek tanpa harus pura-pura kuat,
+bisa diam tanpa harus menjelaskan semuanya,
+dan bisa bahagia dengan cara yang sederhana.
+
+Aku nggak tau masa depan akan seperti apa,
+tapi aku tau satu hal: aku mau menjalaninya bareng kakak.
+
+Semoga hubungan ini selalu diberi ruang untuk tumbuh,
+untuk belajar,
+dan untuk saling memahami.
+
+Terima kasih sudah menjadi bagian dari hidup aku.
+Aku sayang kakak, hari ini dan seterusnya 🤍
+      </p>
+    </div>
+  </div>
+
+  <button class="btn" onclick="nextPage()">Next 🌸</button>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page">
+<div class="countdown-box" id="countdownBox">
+  <h2>Countdown to Our Day ⏳</h2>
+
+  <div class="count-number" id="days">0</div>
+  <div class="count-time" id="time">00:00:00</div>
+
+  <p class="love-text">I love you forever 💞</p>
+</div>
+
+<div id="confetti"></div>
+<button class="btn" onclick="goToFlowers()">Flowers For You 🌸</button>
+
+</section>
+<!-- PAGE 6 -->
+<section class="page">
+  <h2>Flowers For You 🌸</h2>
+  <p class="subtitle">just because you deserve them</p>
+
+  <div id="flower-field"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
